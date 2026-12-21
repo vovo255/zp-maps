@@ -1,10 +1,10 @@
 {
- "osm_time": "2026-12-13T21:20:59Z",
+ "osm_time": "2026-12-20T21:21:20Z",
  "counts": {
-  "highways": 294818,
-  "secondary": 289763,
-  "tertiary": 568944,
-  "unclassified": 828826,
-  "streets": 3025907
+  "highways": 294980,
+  "secondary": 289814,
+  "tertiary": 569180,
+  "unclassified": 828929,
+  "streets": 3026883
  }
 }
